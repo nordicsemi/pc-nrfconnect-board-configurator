@@ -12,7 +12,6 @@ import {
     InfoDialog,
     selectedDevice,
 } from '@nordicsemiconductor/pc-nrfconnect-shared';
-import { clipboard } from 'electron';
 
 import { getConfigArray } from '../Configuration/boardControllerConfigSlice';
 
@@ -51,9 +50,11 @@ const ConfigJsonRender = () => {
                         </DialogButton>
                         <DialogButton
                             variant="primary"
-                            onClick={() => {
-                                clipboard.writeText(JSON.stringify(configData));
-                            }}
+                            onClick={() =>
+                                navigator.clipboard.writeText(
+                                    JSON.stringify(configData),
+                                )
+                            }
                         >
                             Copy
                         </DialogButton>
