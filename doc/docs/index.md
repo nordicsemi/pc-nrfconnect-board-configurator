@@ -12,6 +12,7 @@ For installation instructions, see [Installing nRF Connect for Desktop apps](htt
 - nRF9161 DK
 - nRF9151 DK
 - nRF9151 SMA DK
+- nRF9251 DK
 - nRF54H20 DK
 - nRF54LM20 DK
 - nRF54L15 DK
